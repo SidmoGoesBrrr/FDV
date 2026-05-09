@@ -1,0 +1,61 @@
+inccat,income_label,asset_cat,wmean_value,proportion
+1,Poor,cat_liquid,10675.35,0.051457
+1,Poor,cat_stocks,9574.32,0.04615
+1,Poor,cat_bonds,798.68,0.00385
+1,Poor,cat_retirement,10556.49,0.050884
+1,Poor,cat_insurance,3591.44,0.017311
+1,Poor,cat_home,86616.01,0.417505
+1,Poor,cat_other_re,10083.75,0.048605
+1,Poor,cat_business,59878.99,0.288627
+1,Poor,cat_vehicles,10545.72,0.050832
+1,Poor,cat_other,5140.47,0.024778
+2,Lower-Middle,cat_liquid,19616.16,0.081507
+2,Lower-Middle,cat_stocks,9049.76,0.037603
+2,Lower-Middle,cat_bonds,527.32,0.002191
+2,Lower-Middle,cat_retirement,25224.28,0.104809
+2,Lower-Middle,cat_insurance,6982.29,0.029012
+2,Lower-Middle,cat_home,132292.73,0.549689
+2,Lower-Middle,cat_other_re,15262.11,0.063416
+2,Lower-Middle,cat_business,9151.56,0.038026
+2,Lower-Middle,cat_vehicles,19484.97,0.080962
+2,Lower-Middle,cat_other,3076.96,0.012785
+3,Middle,cat_liquid,29739.49,0.061033
+3,Middle,cat_stocks,29652.51,0.060855
+3,Middle,cat_bonds,501.78,0.00103
+3,Middle,cat_retirement,58917.18,0.120914
+3,Middle,cat_insurance,15895.56,0.032622
+3,Middle,cat_home,218565.57,0.448555
+3,Middle,cat_other_re,35539.64,0.072937
+3,Middle,cat_business,61468.24,0.126149
+3,Middle,cat_vehicles,30190.16,0.061958
+3,Middle,cat_other,6795.33,0.013946
+4,Upper-Middle,cat_liquid,46420.55,0.063514
+4,Upper-Middle,cat_stocks,54258.6,0.074238
+4,Upper-Middle,cat_bonds,2943.38,0.004027
+4,Upper-Middle,cat_retirement,132716.94,0.181586
+4,Upper-Middle,cat_insurance,17416.54,0.02383
+4,Upper-Middle,cat_home,312078.48,0.426993
+4,Upper-Middle,cat_other_re,40406.47,0.055285
+4,Upper-Middle,cat_business,72711.3,0.099485
+4,Upper-Middle,cat_vehicles,42380.84,0.057986
+4,Upper-Middle,cat_other,9541.82,0.013055
+5,High,cat_liquid,93319.86,0.059269
+5,High,cat_stocks,187466.02,0.119063
+5,High,cat_bonds,9999.25,0.006351
+5,High,cat_retirement,402343.31,0.255535
+5,High,cat_insurance,51170.27,0.032499
+5,High,cat_home,509664.82,0.323696
+5,High,cat_other_re,144764.54,0.091942
+5,High,cat_business,106744.85,0.067795
+5,High,cat_vehicles,54979.01,0.034918
+5,High,cat_other,14064.21,0.008932
+6,Very High,cat_liquid,393245.88,0.056555
+6,Very High,cat_stocks,1541623.48,0.221708
+6,Very High,cat_bonds,86879.27,0.012495
+6,Very High,cat_retirement,980203.88,0.140968
+6,Very High,cat_insurance,265971.87,0.038251
+6,Very High,cat_home,1085847.22,0.156161
+6,Very High,cat_other_re,597302.68,0.085901
+6,Very High,cat_business,1833592.01,0.263698
+6,Very High,cat_vehicles,87396.98,0.012569
+6,Very High,cat_other,81317.56,0.011695

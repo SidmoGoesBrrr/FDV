@@ -1,0 +1,25 @@
+# Raw SCF data — too large for git (21MB). Download from Federal Reserve:
+# https://www.federalreserve.gov/econres/scfindex.htm
+SCFP2022.csv
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+*.swp
+Project FDV.txt

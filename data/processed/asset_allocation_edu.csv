@@ -1,0 +1,41 @@
+group_key,group_label,asset_cat,wmean_value,proportion
+1,No High School,cat_liquid,10011.99,0.04919
+1,No High School,cat_stocks,9384.02,0.046105
+1,No High School,cat_bonds,1589.45,0.007809
+1,No High School,cat_retirement,11192.34,0.054989
+1,No High School,cat_insurance,2002.55,0.009839
+1,No High School,cat_home,105854.13,0.520072
+1,No High School,cat_other_re,10575.54,0.051959
+1,No High School,cat_business,32901.25,0.161647
+1,No High School,cat_vehicles,18789.95,0.092317
+1,No High School,cat_other,1236.33,0.006074
+2,High School Diploma,cat_liquid,27529.55,0.058799
+2,High School Diploma,cat_stocks,24582.23,0.052504
+2,High School Diploma,cat_bonds,896.99,0.001916
+2,High School Diploma,cat_retirement,53926.56,0.115179
+2,High School Diploma,cat_insurance,21742.19,0.046438
+2,High School Diploma,cat_home,171949.91,0.36726
+2,High School Diploma,cat_other_re,36046.02,0.076989
+2,High School Diploma,cat_business,97197.56,0.2076
+2,High School Diploma,cat_vehicles,29136.61,0.062232
+2,High School Diploma,cat_other,5189.52,0.011084
+3,Some College,cat_liquid,37114.12,0.059818
+3,Some College,cat_stocks,46126.01,0.074343
+3,Some College,cat_bonds,2851.16,0.004595
+3,Some College,cat_retirement,87411.7,0.140884
+3,Some College,cat_insurance,19166.13,0.030891
+3,Some College,cat_home,219477.28,0.353739
+3,Some College,cat_other_re,43198.38,0.069624
+3,Some College,cat_business,129755.62,0.209131
+3,Some College,cat_vehicles,29889.82,0.048174
+3,Some College,cat_other,5460.33,0.008801
+4,College Degree+,cat_liquid,129391.52,0.059105
+4,College Degree+,cat_stocks,429363.31,0.196129
+4,College Degree+,cat_bonds,23413.54,0.010695
+4,College Degree+,cat_retirement,359921.09,0.164409
+4,College Degree+,cat_insurance,73667.16,0.03365
+4,College Degree+,cat_home,493596.51,0.22547
+4,College Degree+,cat_other_re,180253.53,0.082338
+4,College Degree+,cat_business,426206.33,0.194687
+4,College Degree+,cat_vehicles,44587.02,0.020367
+4,College Degree+,cat_other,28785.84,0.013149

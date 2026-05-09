@@ -1,0 +1,5 @@
+group_key,group_label,risky_pct,safe_pct,moderate_pct,pct_take_risk,avg_networth
+1,No High School,0.25971,0.58691,0.15338,0.0403,171569.81
+2,High School Diploma,0.337093,0.474413,0.188495,0.0468,400037.18
+3,Some College,0.353098,0.449043,0.197859,0.029,528538.79
+4,College Degree+,0.473155,0.328921,0.197925,0.0384,1985023.2
